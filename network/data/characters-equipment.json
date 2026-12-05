@@ -1,7 +1,7 @@
 {
   "version": 1,
   "source": "https://soshage.com/trickcal/unit",
-  "retrievedOn": "2026-11-21",
+  "retrievedOn": "2026-12-05",
   "slotOrder": [
     "armor",
     "weapon",
@@ -22337,6 +22337,275 @@
       ],
       "nameJa": "スピッキー(メイド)",
       "species": "幽霊"
+    },
+    {
+      "id": "10089",
+      "name": "Lion",
+      "iconKey": "Lion",
+      "ranks": [
+        [
+          [
+            "Equip_Icon_Armor101",
+            "Stretched-Out Neck Shirt"
+          ],
+          [
+            "Equip_Icon_Weapon104",
+            "Red Pencil"
+          ],
+          [
+            "Equip_Icon_Armor106",
+            "Red Neck Tube"
+          ],
+          [
+            "Equip_Icon_Armor111",
+            "Old Glasses"
+          ],
+          [
+            "Equip_Icon_Accessory103",
+            "Old Band"
+          ],
+          [
+            "Equip_Icon_Accessory108",
+            "Cooling Neck Warmer"
+          ]
+        ],
+        [
+          [
+            "Equip_Icon_Armor201",
+            "Pawprint T-Shirt"
+          ],
+          [
+            "Equip_Icon_Weapon204",
+            "Dolphin Petite Gun"
+          ],
+          [
+            "Equip_Icon_Armor206",
+            "Cute Neck Tube"
+          ],
+          [
+            "Equip_Icon_Armor211",
+            "Model Student Glasses"
+          ],
+          [
+            "Equip_Icon_Accessory203",
+            "Soft Band"
+          ],
+          [
+            "Equip_Icon_Accessory207",
+            "Toothbrush Cup"
+          ]
+        ],
+        [
+          [
+            "Equip_Icon_Armor301",
+            "New T-Shirt"
+          ],
+          [
+            "Equip_Icon_Weapon304",
+            "Gifted Pencil"
+          ],
+          [
+            "Equip_Icon_Armor306",
+            "Flower-shaped Neck Tube"
+          ],
+          [
+            "Equip_Icon_Armor311",
+            "Winged Glasses"
+          ],
+          [
+            "Equip_Icon_Accessory303",
+            "Sturdy Band"
+          ],
+          [
+            "Equip_Icon_Accessory307",
+            "Handmade Candy Necklace"
+          ]
+        ],
+        [
+          [
+            "Equip_Icon_Armor401",
+            "Springlight Hoodie"
+          ],
+          [
+            "Equip_Icon_Weapon404",
+            "Meow-Pan"
+          ],
+          [
+            "Equip_Icon_Armor406",
+            "Spring Life Vest"
+          ],
+          [
+            "Equip_Icon_Armor411",
+            "Statement Sunglasses"
+          ],
+          [
+            "Equip_Icon_Accessory403",
+            "Watch-Like Band"
+          ],
+          [
+            "Equip_Icon_Accessory407",
+            "Bunny Necklace"
+          ]
+        ],
+        [
+          [
+            "Equip_Icon_Armor501",
+            "Long-Sleeved Hoodie"
+          ],
+          [
+            "Equip_Icon_Weapon504",
+            "Aqua Smash"
+          ],
+          [
+            "Equip_Icon_Armor506",
+            "Green Life Vest"
+          ],
+          [
+            "Equip_Icon_Armor511",
+            "Lamb Mask"
+          ],
+          [
+            "Equip_Icon_Accessory503",
+            "Metal Buckle Wristwatch"
+          ],
+          [
+            "Equip_Icon_Accessory507",
+            "Fox Necklace"
+          ]
+        ],
+        [
+          [
+            "Equip_Icon_Armor601",
+            "Super Meow Hoodie"
+          ],
+          [
+            "Equip_Icon_Weapon604",
+            "Night Knuckles"
+          ],
+          [
+            "Equip_Icon_Armor606",
+            "Star Life Vest"
+          ],
+          [
+            "Equip_Icon_Armor611",
+            "Fake Sunglasses"
+          ],
+          [
+            "Equip_Icon_Accessory603",
+            "Fitness Tracker"
+          ],
+          [
+            "Equip_Icon_Accessory607",
+            "Lion Necklace"
+          ]
+        ],
+        [
+          [
+            "Equip_Icon_Armor701",
+            "Cutesy Rabbit Hoodie"
+          ],
+          [
+            "Equip_Icon_Weapon704",
+            "Aqua Carrot"
+          ],
+          [
+            "Equip_Icon_Armor706",
+            "Lifeguard's Life Vest"
+          ],
+          [
+            "Equip_Icon_Armor711",
+            "Flower Sunglasses"
+          ],
+          [
+            "Equip_Icon_Accessory703",
+            "Smartwatch"
+          ],
+          [
+            "Equip_Icon_Accessory707",
+            "Crystal Necklace"
+          ]
+        ],
+        [
+          [
+            "Equip_Icon_Armor801",
+            "Power Wing Padded Jacket"
+          ],
+          [
+            "Equip_Icon_Weapon804",
+            "Frost Moose Pan"
+          ],
+          [
+            "Equip_Icon_Armor806",
+            "Cutesy Heart Life Vest"
+          ],
+          [
+            "Equip_Icon_Armor811",
+            "Neighborhood Villain Mask"
+          ],
+          [
+            "Equip_Icon_Accessory803",
+            "Enhanced Communication Wristwatch"
+          ],
+          [
+            "Equip_Icon_Accessory807",
+            "Amethyst Necklace"
+          ]
+        ],
+        [
+          [
+            "Equip_Icon_Armor901",
+            "Magical★Miracle Long Padded Jacket"
+          ],
+          [
+            "Equip_Icon_Weapon904",
+            "Butterfly Pan"
+          ],
+          [
+            "Equip_Icon_Armor906",
+            "Clown's Life Vest"
+          ],
+          [
+            "Equip_Icon_Armor911",
+            "Forgotten Hero's Gas Mask"
+          ],
+          [
+            "Equip_Icon_Accessory903",
+            "Premium New Wristwatch"
+          ],
+          [
+            "Equip_Icon_Accessory907",
+            "Magic Warrior's Necklace"
+          ]
+        ],
+        [
+          [
+            "Equip_Icon_Armor1001",
+            "Cozy Padded Jacket"
+          ],
+          [
+            "Equip_Icon_Weapon1004",
+            "Tongue Loosener"
+          ],
+          [
+            "Equip_Icon_Armor1007",
+            "MVP Hat"
+          ],
+          [
+            "Equip_Icon_Armor1013",
+            "Nostalgic Plush Slippers"
+          ],
+          [
+            "Equip_Icon_Accessory1003",
+            "Miracle Morning"
+          ],
+          [
+            "Equip_Icon_Accessory1007",
+            "Drink Up Right Meow"
+          ]
+        ]
+      ],
+      "nameJa": "リオン",
+      "species": "獣人"
     },
     {
       "id": "10092",
