@@ -1,7 +1,7 @@
 {
   "version": 1,
   "source": "https://soshage.com/trickcal/unit",
-  "retrievedOn": "2026-12-05",
+  "retrievedOn": "2027-01-01",
   "slotOrder": [
     "armor",
     "weapon",
@@ -22606,6 +22606,275 @@
       ],
       "nameJa": "リオン",
       "species": "獣人"
+    },
+    {
+      "id": "10090",
+      "name": "Opal",
+      "iconKey": "Opal",
+      "ranks": [
+        [
+          [
+            "Equip_Icon_Armor104",
+            "Red Skirt"
+          ],
+          [
+            "Equip_Icon_Weapon104",
+            "Red Pencil"
+          ],
+          [
+            "Equip_Icon_Armor109",
+            "Hastily Made Cone Hat"
+          ],
+          [
+            "Equip_Icon_Armor114",
+            "Ordinary Slippers"
+          ],
+          [
+            "Equip_Icon_Accessory103",
+            "Old Band"
+          ],
+          [
+            "Equip_Icon_Accessory108",
+            "Cooling Neck Warmer"
+          ]
+        ],
+        [
+          [
+            "Equip_Icon_Armor204",
+            "Ribbon Skirt"
+          ],
+          [
+            "Equip_Icon_Weapon204",
+            "Dolphin Petite Gun"
+          ],
+          [
+            "Equip_Icon_Armor209",
+            "Golden Cone Hat"
+          ],
+          [
+            "Equip_Icon_Armor214",
+            "Headband"
+          ],
+          [
+            "Equip_Icon_Accessory203",
+            "Soft Band"
+          ],
+          [
+            "Equip_Icon_Accessory208",
+            "Hiking Neck Warmer"
+          ]
+        ],
+        [
+          [
+            "Equip_Icon_Armor304",
+            "Heart-pattern Skirt"
+          ],
+          [
+            "Equip_Icon_Weapon304",
+            "Gifted Pencil"
+          ],
+          [
+            "Equip_Icon_Armor309",
+            "Birthday Cake Hat"
+          ],
+          [
+            "Equip_Icon_Armor314",
+            "Striped Headband"
+          ],
+          [
+            "Equip_Icon_Accessory303",
+            "Sturdy Band"
+          ],
+          [
+            "Equip_Icon_Accessory308",
+            "Striped Toothbrush Cup"
+          ]
+        ],
+        [
+          [
+            "Equip_Icon_Armor404",
+            "Springlight Dress"
+          ],
+          [
+            "Equip_Icon_Weapon404",
+            "Meow-Pan"
+          ],
+          [
+            "Equip_Icon_Armor409",
+            "Springlight Crown"
+          ],
+          [
+            "Equip_Icon_Armor414",
+            "Bear Ears Headband"
+          ],
+          [
+            "Equip_Icon_Accessory403",
+            "Watch-Like Band"
+          ],
+          [
+            "Equip_Icon_Accessory408",
+            "Plastic Toothbrush Cup"
+          ]
+        ],
+        [
+          [
+            "Equip_Icon_Armor504",
+            "Verdure Dress"
+          ],
+          [
+            "Equip_Icon_Weapon504",
+            "Aqua Smash"
+          ],
+          [
+            "Equip_Icon_Armor509",
+            "Anonymous Balaclava"
+          ],
+          [
+            "Equip_Icon_Armor514",
+            "Green Canvas Sneakers"
+          ],
+          [
+            "Equip_Icon_Accessory503",
+            "Metal Buckle Wristwatch"
+          ],
+          [
+            "Equip_Icon_Accessory508",
+            "Quality Toothbrush Cup"
+          ]
+        ],
+        [
+          [
+            "Equip_Icon_Armor604",
+            "Outing Dress"
+          ],
+          [
+            "Equip_Icon_Weapon604",
+            "Night Knuckles"
+          ],
+          [
+            "Equip_Icon_Armor609",
+            "Skyflower Crown"
+          ],
+          [
+            "Equip_Icon_Armor614",
+            "Super Meow Headband"
+          ],
+          [
+            "Equip_Icon_Accessory603",
+            "Fitness Tracker"
+          ],
+          [
+            "Equip_Icon_Accessory608",
+            "Cutesy Cup"
+          ]
+        ],
+        [
+          [
+            "Equip_Icon_Armor704",
+            "Summer Dress"
+          ],
+          [
+            "Equip_Icon_Weapon704",
+            "Aqua Carrot"
+          ],
+          [
+            "Equip_Icon_Armor709",
+            "Glass Tiara"
+          ],
+          [
+            "Equip_Icon_Armor714",
+            "Frill Headband"
+          ],
+          [
+            "Equip_Icon_Accessory703",
+            "Smartwatch"
+          ],
+          [
+            "Equip_Icon_Accessory708",
+            "Handmade Ceramic Cup"
+          ]
+        ],
+        [
+          [
+            "Equip_Icon_Armor804",
+            "Evening Gown"
+          ],
+          [
+            "Equip_Icon_Weapon804",
+            "Frost Moose Pan"
+          ],
+          [
+            "Equip_Icon_Armor809",
+            "Bike Wing Helmet"
+          ],
+          [
+            "Equip_Icon_Armor814",
+            "U-Crown Snorkel"
+          ],
+          [
+            "Equip_Icon_Accessory803",
+            "Enhanced Communication Wristwatch"
+          ],
+          [
+            "Equip_Icon_Accessory808",
+            "Custom Tumbler"
+          ]
+        ],
+        [
+          [
+            "Equip_Icon_Armor904",
+            "Ballgown"
+          ],
+          [
+            "Equip_Icon_Weapon904",
+            "Butterfly Pan"
+          ],
+          [
+            "Equip_Icon_Armor909",
+            "Superhero Helmet"
+          ],
+          [
+            "Equip_Icon_Armor914",
+            "Forgotten Hero's Combat Boots"
+          ],
+          [
+            "Equip_Icon_Accessory903",
+            "Premium New Wristwatch"
+          ],
+          [
+            "Equip_Icon_Accessory908",
+            "Twinkle Tumbler"
+          ]
+        ],
+        [
+          [
+            "Equip_Icon_Armor1004",
+            "Sunset Glow Dress"
+          ],
+          [
+            "Equip_Icon_Weapon1004",
+            "Tongue Loosener"
+          ],
+          [
+            "Equip_Icon_Armor1010",
+            "Secrecy Helmet"
+          ],
+          [
+            "Equip_Icon_Armor1016",
+            "Shoupa Thunderboard"
+          ],
+          [
+            "Equip_Icon_Accessory1003",
+            "Miracle Morning"
+          ],
+          [
+            "Equip_Icon_Accessory1008",
+            "Bleepity Bloop Mini-Game"
+          ]
+        ]
+      ],
+      "nameJa": "オパール",
+      "species": "竜族"
     },
     {
       "id": "10092",
